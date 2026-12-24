@@ -86,6 +86,18 @@ tests.jsonl       Test questions with keywords and reference answers
 
 ---
 
+### Results (12 questions, 18 chunks)
+
+| Metric | Score |
+|---|---|
+| Mean Reciprocal Rank | 0.93 |
+| Keyword coverage | 100% |
+| Accuracy | 4.00/5 |
+| Completeness | 5.00/5 |
+| Relevance | 3.92/5 |
+
+Retrieval found every expected keyword. Some answers lost points for adding details that were not in the reference answer. The knowledge base is small, so more documents would be needed for a harder retrieval test.
+
 ## Credits
 
 The LLM chunking, re-ranking and evaluation approach comes from Ed Donner's LLM Engineering course. I applied it to my own documents and test questions.
