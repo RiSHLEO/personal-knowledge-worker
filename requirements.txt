@@ -1,0 +1,8 @@
+openai
+litellm
+chromadb
+pydantic
+python-dotenv
+tqdm
+tenacity
+gradio
